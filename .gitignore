@@ -1,0 +1,7 @@
+data/arrays/
+_archive/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.tmp
+*.tmp.jpg
